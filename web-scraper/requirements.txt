@@ -1,0 +1,7 @@
+requests
+httpx[http2]
+beautifulsoup4
+lxml
+playwright
+fake-useragent
+apscheduler
